@@ -10,7 +10,7 @@
 
 ## The entry
 
-> Tip: press F to pay respects to your salary, then keep walking - rent day is a boss fight with no save point before it.
+> Tip: press F to pay respects to your salary, then keep walking - rent day is a boss fight with no save point.
 
 Game language doing real-life work: the salary dies on arrival, rent is the boss, and there is no checkpoint to reload from. Second person, fake-helpful, one clean turn.
 

@@ -7,7 +7,7 @@ import { join } from "node:path";
 
 const TIP =
   "Tip: press F to pay respects to your salary, then keep walking - " +
-  "rent day is a boss fight with no save point before it.";
+  "rent day is a boss fight with no save point.";
 
 const MAX_CHARS = 160;
 const MAX_WORDS = 25;
